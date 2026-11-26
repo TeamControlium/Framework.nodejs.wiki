@@ -1,1 +1,1 @@
-[API_AUTWrapper](API_AUT_Wrapper)
+[API_AUTWrapper](/wiki/API_AUT_Wrapper)
