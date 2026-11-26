@@ -1,6 +1,7 @@
-# @controlium/framework
+# TeamControlium Nodejs Framework - @controlium/framework
+ESM-only, Node.js >= 22.
 
-Layer 2 of the Controlium ecosystem — API-level test automation. ESM-only, Node.js >= 22.
+Team Controlium's primary Nodejs-based test automation framework.  Providing functionality to enable development of sustainable Test Suites providing high-test-count, high-coverage, functional and integration-based automated tests.
 
 ```sh
 npm install @controlium/framework
