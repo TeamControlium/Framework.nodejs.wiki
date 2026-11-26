@@ -1,0 +1,27 @@
+{
+  // Markdown All in One
+  "markdown.extension.toc.levels": "2..6",
+  "markdown.extension.toc.updateOnSave": true,
+  "markdown.extension.toc.unorderedList.marker": "-",
+  "markdown.extension.orderedList.marker": "one",
+  "markdown.extension.list.indentationSize": "adaptive",
+  "markdown.extension.italic.indicator": "_",
+  "markdown.extension.tableFormatter.enabled": true,
+  "markdown.extension.preview.autoShowPreviewToSide": false,
+
+  // Foam — resolves [Text](PageName) links between these wiki pages for hover preview,
+  // backlinks, and the graph view; also understands [[PageName]] wikilinks if used later.
+  "foam.completion.label": "identifier",
+  "foam.edit.linkReferenceDefinitions": "off",
+  "foam.links.hover.enable": true,
+  "foam.graph.titleMaxLength": 64,
+
+  "[markdown]": {
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "other": "on",
+      "comments": "off",
+      "strings": "off"
+    }
+  }
+}
